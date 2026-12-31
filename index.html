@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>The Morning Sheet</title>
+<meta name="description" content="A daily morning briefing page in the style of a newspaper front page: news, weather, quiz, chess puzzle, language phrasebook, push-up and climbing trackers, job radar and sport.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=Noto+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pushups.css">
+<link rel="stylesheet" href="calendar.css">
+<link rel="stylesheet" href="train.css">
+<link rel="stylesheet" href="climb.css">
+</head>
+<body>
+<main class="page" data-edition="2026-12-31" data-issue="45">
+
+<header class="cover">
+  <div class="meta"><span>Issue 045</span><span>Thursday 31 December</span></div>
+  <h1>The<br>Morning<br>Sheet</h1>
+  <p>Sport, news and one new thing. All times UK. Tap any + row for the detail.</p>
+  <div class="legend"><span class="tag free">Free</span><span class="tag sky">Subscription</span><span class="tag paid">Paid extra</span><span class="key"><i></i>New</span><span class="key">Updated</span><span class="key dim">Grey: seen before</span></div>
+  <a class="jobsbtn" href="#jobboard"><b>Job Radar</b><span id="jb-btn-count">Open</span></a>
+</header>
+<nav aria-label="Sections">
+  <a href="#coming">Coming up</a><a href="#citynews">Local</a><a href="#town">What's on</a><a href="#jobboard">Jobs</a><a href="#gigs">Gigs</a><a href="#news">News</a><a href="#money">Money</a><a href="#learn">Learn</a><a href="#quiz">Quiz</a><a href="#chess">Chess</a><a href="#lang">Languages</a><a href="#pushups">Push-ups</a><a href="#sports">Sport</a>
+</nav>
+
+
+
+<div class="bigthing">
+  <span class="k">One big thing</span>
+  <p>Sample "one big thing": the single most important story of the morning, in two sentences, with the source named.</p>
+</div>
+
+<section id="coming">
+  <h2>Coming up <small>shared calendar</small></h2>
+  <div id="cal"><p class="lede">Loading the calendar...</p></div>
+  <script type="application/json" id="cal-data">{"generated": "2026-12-31", "events": [{"t": "Dentist", "s": "2027-01-04", "e": "2027-01-04", "time": "09:30", "who": "alex"}, {"t": "Dinner with friends", "s": "2027-01-08", "e": "2027-01-08", "time": "19:00", "who": "both"}, {"t": "Sam: team away day", "s": "2027-01-12", "e": "2027-01-12", "who": "sam"}, {"t": "Mum's birthday", "s": "2027-01-15", "e": "2027-01-15", "who": "family"}, {"t": "Weekend away", "s": "2027-01-23", "e": "2027-01-24", "who": "both"}]}</script>
+</section>
+
+<section id="citynews" class="alt">
+  <h2>Local news <small>what's happening in the city</small></h2>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample local news headline</span></summary><p>A two or three sentence summary of the story, written by the daily agent from a live feed. Every row has a source link and a marker: new, seen or updated.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="town">
+  <h2>This week locally <small>what's on</small></h2>
+<details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Book ahead</h3>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sat</span><span class="what">Sample local event this week</span></summary><p>What it is, where and when. Free or paid is shown with a tag.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="jobs" class="alt">
+  <h2>Job radar <small>top new matches</small></h2>
+  <div id="jbteaser"><p class="jbempty">Loading today's matches…</p></div>
+  <a class="jobsbtn" href="#jobboard"><b>Open Job Radar</b><span>New, saved and history</span></a>
+</section>
+
+<section id="gigs">
+  <h2>Gig radar <small>UK dates</small></h2>
+  <h3>Near you</h3>
+<details class="new"><summary><span class="when">12 Feb 27</span><span class="what"><b>Sample Band</b>, Sample Venue<span class="tag home">On sale now</span></span></summary><p>Gigs for a rotating list of favourite artists, checked against a ticketing site.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>London</h3>
+<details class="new"><summary><span class="when">12 Feb 27</span><span class="what"><b>Sample Band</b>, Sample Venue<span class="tag home">On sale now</span></span></summary><p>Gigs for a rotating list of favourite artists, checked against a ticketing site.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Further afield</h3>
+<details class="new"><summary><span class="when">12 Feb 27</span><span class="what"><b>Sample Band</b>, Sample Venue<span class="tag home">On sale now</span></span></summary><p>Gigs for a rotating list of favourite artists, checked against a ticketing site.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="news">
+<h2>Off the pitch <small>news, money, science, AI</small></h2>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Money</h3>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Business</h3>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Science</h3>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Housing</h3>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>AI</h3>
+<details class="new"><summary><span class="when">World</span><span class="what">Sample national or world headline</span></summary><p>A short summary with the source named. The agent keeps this to the biggest stories.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Weather</h3>
+  <div class="wx" id="wx" role="group" aria-label="Pick a day"></div>
+  <div class="wxday" id="wxday" aria-live="polite"></div>
+  <script type="application/json" id="wx-data">[{"d": "THU", "date": "Thu 31 Dec", "hi": 7, "lo": 5, "h": [["9am", "Sunny intervals", 6, 40, 13], ["12pm", "Sunny intervals", 7, 10, 13], ["3pm", "Sunny intervals", 7, 40, 11], ["6pm", "Partly cloudy night", 6, 20, 10], ["9pm", "Clear night", 5, 10, 11]], "sum": "Sunny intervals and cold, a few showers possible, 5 to 7"}, {"d": "FRI", "date": "Fri 1 Jan", "hi": 6, "lo": 3, "h": [["12am", "Light rain", 5, 70, 7], ["3am", "Light rain", 4, 70, 7], ["6am", "Heavy rain", 5, 95, 8], ["9am", "Heavy rain", 6, 95, 7], ["12pm", "Light rain", 3, 80, 10], ["3pm", "Cloudy", 4, 10, 10], ["6pm", "Partly cloudy night", 4, 20, 8], ["9pm", "Partly cloudy night", 4, 30, 8]], "sum": "Heavy rain early, lighter by midday and brighter later, 3 to 6"}, {"d": "SAT", "date": "Sat 2 Jan", "hi": 6, "lo": 3, "h": [["12am", "Partly cloudy night", 4, 30, 7], ["3am", "Partly cloudy night", 4, 20, 7], ["6am", "Partly cloudy night", 3, 30, 8], ["9am", "Sunny intervals", 3, 30, 8], ["12pm", "Sunny intervals", 5, 20, 8], ["3pm", "Sunny intervals", 6, 20, 7], ["6pm", "Clear night", 4, 10, 6], ["9pm", "Clear night", 3, 10, 6]], "sum": "Dry with sunny intervals, cold at 3 to 6", "best": true}, {"d": "SUN", "date": "Sun 3 Jan", "hi": 5, "lo": 2, "h": [["12am", "Clear night", 2, 10, 5], ["3am", "Clear night", 2, 10, 6], ["6am", "Partly cloudy night", 2, 30, 5], ["9am", "Sunny intervals", 3, 30, 3], ["12pm", "Sunny intervals", 5, 20, 6], ["3pm", "Sunny intervals", 5, 30, 6], ["6pm", "Clear night", 4, 20, 6], ["9pm", "Clear night", 2, 10, 5]], "sum": "Clear and cold overnight, then sunny intervals, 2 to 5"}, {"d": "MON", "date": "Mon 4 Jan", "hi": 8, "lo": 2, "h": [["12am", "Clear night", 2, 10, 5], ["3am", "Clear night", 3, 10, 4], ["6am", "Clear night", 3, 10, 3], ["9am", "Sunny intervals", 5, 20, 5], ["12pm", "Cloudy", 6, 30, 7], ["3pm", "Cloudy", 8, 40, 9], ["6pm", "Cloudy", 8, 50, 8], ["9pm", "Light rain", 8, 70, 10]], "sum": "Clear start, cloudy with light rain by evening, 2 to 8"}, {"d": "TUE", "date": "Tue 5 Jan", "hi": 10, "lo": 9, "h": [["12am", "Light rain", 9, 70, 10], ["3am", "Light rain", 9, 60, 11], ["6am", "Light rain", 9, 40, 9], ["9am", "Cloudy", 9, 30, 9], ["12pm", "Sunny intervals", 10, 20, 9], ["3pm", "Sunny intervals", 10, 10, 9], ["6pm", "Partly cloudy night", 10, 10, 8], ["9pm", "Partly cloudy night", 10, 10, 8]], "sum": "Mild and cloudy, light rain early, 9 to 10"}]</script>
+  <p class="lede">Sample weather summary: a few sentences on the week ahead.</p>
+</section>
+
+<section id="money">
+  <h2>Money tips <small>from Martin Lewis and MSE</small></h2>
+<details class="new"><summary><span class="when">Energy</span><span class="what">Sample money tip of the day</span></summary><p>A practical tip from a consumer-money site, with the source linked.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="weird" class="alt">
+  <h2>Weird but true <small>strange, and real</small></h2>
+
+  <div class="tip weird">
+  <span class="eyebrow" style="color:var(--red)">Somewhere, some time</span>
+    <p><b>A sample weird but true story.</b> One short paragraph about something strange and real, with a link to read more.</p>
+    <a class="src" href="https://example.com/" target="_blank" rel="noopener">Read more</a>
+  </div>
+</section>
+
+<section id="learn" class="notes"><div class="eyebrow">The manager's notes &middot; Sample topic</div>
+  <h2>A sample explainer headline goes here</h2>
+  <p>One short explainer paragraph on a sport or topic, rotating each day.</p>
+  <div class="two">
+    <div><div class="eyebrow">Word of the day</div><div class="word">THRESHOLD</div><p>noun. The strip at the bottom of a doorway, and the point at which something begins.</p></div>
+  </div>
+</section>
+
+<section id="quiz" class="quiz">
+  <h2>Morning quiz <small>tap an answer</small></h2>
+  <p class="lede" id="quiz-score">A few questions. Ones you get wrong come back another day.</p>
+  <div id="quiz-box" style="display:grid;gap:14px"></div>
+  <script type="application/json" id="quiz-data">[{"id": "q-20261205-1", "q": "In France, what is traditionally eaten at Chandeleur on 2 February?", "o": ["Crêpes", "Mussels", "Chestnuts", "Fondue"], "a": 0, "n": "Crêpes. A French custom is to flip one while holding a coin for luck.", "retry": true}, {"id": "q-20261231-2", "q": "Auld Lang Syne, sung at midnight on New Year's Eve, is credited to which Scottish poet?", "o": ["Walter Scott", "Robert Burns", "Robert Louis Stevenson", "James Hogg"], "a": 1, "n": "Robert Burns, who sent it to a song collection in 1788 after writing down and reworking older words. The title roughly means 'for old times' sake'."}, {"id": "q-20261231-3", "q": "In which athletics event would you see the Fosbury Flop?", "o": ["Pole vault", "Long jump", "Triple jump", "High jump"], "a": 3, "n": "The high jump. Dick Fosbury won Olympic gold in Mexico City in 1968 by going over the bar backwards, and almost everyone has jumped that way since."}, {"id": "q-20261231-4", "q": "From this week's issue: Nick Park, knighted in the New Year Honours, created which cheese-loving inventor and his dog?", "o": ["Wallace and Gromit", "Shaun and Bitzer", "Morph and Chas", "Pingu and Pinga"], "a": 0, "n": "Wallace and Gromit. Park first joined Aardman in 1985 to finish his college film A Grand Day Out."}]</script>
+</section>
+
+<section id="chess" class="alt">
+  <h2>Chess puzzle <small>Lichess daily</small></h2>
+  <div class="cz">
+    <p class="info" id="cz-info"></p>
+    <div class="board" id="cz-board" role="grid" aria-label="Chess board"></div>
+    <p class="czmsg" id="cz-msg" role="status"></p>
+    <div class="czbtns"><button type="button" id="cz-hint">Hint</button><button type="button" id="cz-reset">Start again</button><button type="button" id="cz-show">Show solution</button><a id="cz-link" href="https://lichess.org/training/daily" target="_blank" rel="noopener">Open on Lichess</a></div>
+  </div>
+  <script type="application/json" id="chess-data">{"id": "eHjBk", "fen": "8/p7/8/1p3pk1/1Pp5/P1P1KP2/8/8 b - - 1 53", "solution": ["a7a6", "e3f2", "g5f4", "f2e2", "f4g3"], "lastMove": "d4e3", "rating": 1954, "themes": ["endgame", "zugzwang", "crushing", "quietMove", "long", "pawnEndgame"], "date": "2026-12-31"}</script>
+</section>
+
+<section id="langs">
+  <h2>Languages <small>five minutes a day</small></h2>
+  <div id="lg-teaser"><p class="lede">Loading…</p></div>
+  <a class="jobsbtn" href="#lang"><b>Open the Phrasebook</b><span id="lg-btn">Open</span></a>
+</section>
+
+<section id="pushups" class="alt">
+  <h2>Push-ups <small id="pu-sub">20 a day</small></h2>
+  <div id="pu">
+    <div class="pu-today" id="pu-today">
+      <span class="big" id="pu-target">…</span>
+      <span class="lab" id="pu-target-lab">Loading…</span>
+      <p class="note" id="pu-note"></p>
+      <div class="pu-prog"><i id="pu-bar"></i></div>
+    </div>
+    <div class="pu-add" role="group" aria-label="Add push-ups to today">
+      <button type="button" data-add="5">+5</button><button type="button" data-add="10">+10</button><button type="button" data-add="15">+15</button><button type="button" data-add="20">+20</button>
+    </div>
+    <div class="pu-row"><input id="pu-n" type="number" inputmode="numeric" min="1" max="1000" placeholder="Other amount" aria-label="Other amount"><button type="button" class="primary" id="pu-addc">Add</button><button type="button" id="pu-undo">Undo last</button></div>
+    <p class="pu-msg" id="pu-msg" role="status"></p>
+    <div class="pu-stats">
+      <div><b id="pu-s-month">0</b><span id="pu-s-plan">this month</span></div>
+      <div><b id="pu-s-streak">0</b><span>Days on track</span></div>
+      <div><b id="pu-s-best">0</b><span>Best day</span></div>
+      <div><b id="pu-s-total">0</b><span>All time</span></div>
+    </div>
+    <div class="pu-charts" id="pu-charts"></div>
+    <details class="pu-more"><summary>Log a missed or earlier day</summary>
+      <div class="pu-row"><label for="pu-pday">Day, and the total you did that day</label><input id="pu-pday" type="date"><input id="pu-pn" type="number" inputmode="numeric" min="0" max="2000" placeholder="Total" aria-label="Total for that day"><button type="button" class="primary" id="pu-psave">Save</button></div>
+    </details>
+    <details class="pu-more"><summary>Settings</summary>
+      <div class="pu-row"><label for="pu-start">Start date</label><input id="pu-start" type="date"></div>
+      <div class="pu-row"><label for="pu-base">Daily amount in the first month, then the rise each month</label><input id="pu-base" type="number" min="0" max="500" aria-label="Daily amount in the first month"><input id="pu-step" type="number" min="0" max="100" aria-label="Rise each month"><button type="button" class="primary" id="pu-csave">Save</button></div>
+    </details>
+  </div>
+</section>
+
+<section>
+  <h2>Extras</h2>
+  <div class="extras">
+    <div><span class="k">Number of the day</span><span class="num">42</span><span class="lede">A sample number with one line of context.</span></div>
+    <div><span class="k">On this day</span><span class="lede">A sample historical event.</span></div>
+    <div><span class="k">Chat-starter</span><span class="lede">What is the best thing you did, ate or drank this year?</span></div>
+  </div>
+</section>
+
+<!-- Sport rules for the daily agent live in the task prompt. Keep this comment in every issue. -->
+<div class="sporthead" id="sports">
+  <h2>The sport bit</h2>
+  <p>Results and the big events worth watching, plus the next local games.</p>
+</div>
+
+<section id="results">
+  <h2>Full time <small>since last time</small></h2>
+<p class="lede">Sample one line summary of the football results.</p>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample result: Team A 2, Team B 1</span></summary><p>A one or two line match report.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Round the grounds</h3>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample result: Team A 2, Team B 1</span></summary><p>A one or two line match report.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="dontmiss" class="alt">
+  <h2>Don't miss <small>any sport</small></h2>
+  <div class="dates">
+  <details class="date new"><summary><span class="d">9<span>JAN</span></span><span><b>Sample big sporting event</b><span class="tag">Free TV</span><br><span class="lede">One line on why it is worth watching.</span></summary><p>More detail on the event.</p></details>
+  </div>
+</section>
+
+<section id="bristol">
+  <h2>Fixtures <small>local team</small></h2>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+
+<section id="sport" class="alt">
+  <h2>Your sports <small>next 14 days</small></h2>
+  <h3>Tennis</h3>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Golf</h3>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Boxing</h3>
+<details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Climbing</h3>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+  <h3>Cycling</h3>
+  <details class="new"><summary><span class="when">Sample</span><span class="what">Sample event worth watching</span></summary><p>When it is on, and where to watch it.</p><a class="src" href="https://example.com/" target="_blank" rel="noopener">Read on example.com</a></details>
+</section>
+<section class="alt">
+  <h2>My picks</h2>
+  <ol class="picks">
+    <li><span><b>Do: a sample action for today.</b> One sentence on why.</span></li>
+    <li><span><b>Watch: a sample thing worth watching.</b> One sentence on when.</span></li>
+  </ol>
+</section>
+
+<footer>
+  <span>Sample issue. The daily agent fills in each section from live sources and lists them here.</span>
+  <ul>
+    <li><a href="https://example.com/">Example source</a></li>
+  </ul>
+</footer>
+
+</main>
+
+<div id="jobboard" class="page" aria-label="Job Radar">
+  <header class="jbtop">
+    <a class="back" href="#sheet">Back to the Morning Sheet</a>
+    <h1>Job<br>Radar</h1>
+    <p>New matches from employers' careers pages and job boards, filtered to strong fits. Tap Save, Applied or Not for me.</p>
+  </header>
+  <div class="jbstats">
+    <div><b id="jb-n-today">0</b><span>New today</span></div>
+    <div><b id="jb-n-week">0</b><span>This week</span></div>
+    <div><b id="jb-n-saved">0</b><span>Saved</span></div>
+    <div><b id="jb-n-applied">0</b><span>Applied</span></div>
+  </div>
+  <div class="jbfilter" role="group" aria-label="Filter by area">
+    <button type="button" data-area="all" aria-pressed="true">All</button>
+    <button type="button" data-area="bristol">Local area</button>
+    <button type="button" data-area="wales">South Wales</button>
+    <button type="button" data-area="remote">Remote</button>
+  </div>
+  <section class="alt"><h2>New today</h2><div id="jb-today"></div></section>
+  <section id="jb-manual-sec"><h2>Check these yourself <small>sites that block me</small></h2><p class="lede">These sites won't let me in, so here are a few for you to look at by hand. Tap Done and each one comes back round when it's due again.</p><div id="jb-manual"></div></section>
+  <section><h2>Earlier <small>last 14 days</small></h2><div id="jb-week"></div></section>
+  <section class="alt"><h2>Saved</h2><div id="jb-saved"></div></section>
+  <section><h2>Job history <small>applied</small></h2><div id="jb-applied"></div><p class="status" id="jb-hidden"></p></section>
+  <footer><span id="jb-status" role="status">Loading jobs…</span><span>Checked each morning across employers' own careers pages, with Reed as a backstop. Older weaker matches are hidden; tap Strong fits only to see them.</span></footer>
+</div>
+
+
+<div id="langview" class="page" aria-label="Phrasebook">
+  <header class="lgtop">
+    <a class="back" href="#sheet">Back to the Morning Sheet</a>
+    <h1>The<br>Phrasebook</h1>
+    <p>Five minutes a day, more if you fancy it. French, Russian letters with first words alongside, short notes on how each language works, and a word of the day in three languages. Mandarin joins when you're ready. Games further down for when you want more. Words you miss come back sooner; words you know get spaced out. Missed a day? Your streak survives one, and the next lesson catches you up first.</p>
+  </header>
+  <div class="jbstats">
+    <div><b id="lg-n-day">1</b><span>Day</span></div>
+    <div><b id="lg-n-streak">0</b><span>Streak</span></div>
+    <div><b id="lg-n-words">0</b><span>Learnt</span></div>
+    <div><b id="lg-n-due">0</b><span>To review</span></div>
+  </div>
+  <div class="lgstage" id="lg-stage" aria-live="polite"></div>
+  <section><h2>How it works <small>grammar notes</small></h2><div id="lg-rules"></div></section>
+  <section class="alt"><h2>Your words <small>tap to hear</small></h2><div id="lg-words"></div></section>
+  <footer><span id="lg-env" role="status">Checking sound and mic…</span><span>A new lesson lands every morning with the Sheet. Tap "I know this already" on anything you know and it moves you on faster.</span></footer>
+  <script type="application/json" id="lang-data">{"date": "2026-12-31", "day": 17, "active": ["fr"], "plan": "Day 17, French. A sample plan line, written each morning from your progress.", "new": [{"id": "fr-0051", "lang": "fr", "kind": "word", "t": "Je", "r": "zhuh", "e": "I", "say": "je", "pic": "🙋", "note": "Small j unless it starts a sentence. Before a vowel it shortens to j', as in J'ai faim, which you already know.", "ex": {"t": "Je regarde la télé.", "r": "zhuh ruh-GARD la tay-LAY", "e": "I'm watching TV.", "w": ["Je", "regarde", "la", "télé."], "x": ["Tu", "Il", "regardes"]}, "drills": [{"s": "___ regarde la télé. (I)", "a": "Je", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "I'm watching TV.", "say": "Je regarde la télé.", "n": "Je is I. Regarde looks the same after je, il and elle, so the word in brackets is what tells you."}, {"s": "___ travaille ici. (I)", "a": "Je", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "I work here.", "say": "Je travaille ici.", "n": "Je means I."}]}, {"id": "fr-0052", "lang": "fr", "kind": "word", "t": "Tu", "r": "tew", "e": "you (one person you know well)", "say": "tu", "pic": "🫵", "note": "Tu is for family, friends, children and pets. The polite and plural 'you', vous, comes in the next lesson.", "ex": {"t": "Tu chantes bien.", "r": "tew SHANT bee-AN", "e": "You sing well.", "w": ["Tu", "chantes", "bien."], "x": ["Je", "Il", "chante"]}, "drills": [{"s": "___ regardes la télé. (you, a friend)", "a": "Tu", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "You're watching TV.", "say": "Tu regardes la télé.", "n": "Tu is you. The verb picks up an s after tu: je regarde, tu regardes."}, {"s": "___ travailles ici ? (you, a friend)", "a": "Tu", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "Do you work here?", "say": "Tu travailles ici ?", "n": "Tu means you, to one person you know well."}]}, {"id": "fr-0053", "lang": "fr", "kind": "word", "t": "Il", "r": "eel", "e": "he, or 'it' for a masculine thing", "say": "il", "pic": "👨", "note": "Il also means 'it'. You have already met that in Il est huit heures and Il fait froid.", "ex": {"t": "Il travaille ici.", "r": "eel tra-VY ee-SEE", "e": "He works here.", "w": ["Il", "travaille", "ici."], "x": ["Elle", "Je", "travailles"]}, "drills": [{"s": "___ chante bien. (he)", "a": "Il", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "He sings well.", "say": "Il chante bien.", "n": "Il is he. Chante is the same after je, il and elle."}, {"s": "___ cherche un livre. (he)", "a": "Il", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "He's looking for a book.", "say": "Il cherche un livre.", "n": "Il means he, and it for a masculine thing."}]}, {"id": "fr-0054", "lang": "fr", "kind": "word", "t": "Elle", "r": "el", "e": "she, or 'it' for a feminine thing", "say": "elle", "pic": "👩", "note": "Same idea as il: elle is also 'it' for something feminine. You know Elle est très gentille already.", "ex": {"t": "Elle mange un gâteau.", "r": "el monzh uhn ga-TOH", "e": "She's eating a cake.", "w": ["Elle", "mange", "un", "gâteau."], "x": ["Il", "Tu", "manges"]}, "drills": [{"s": "___ danse bien. (she)", "a": "Elle", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "She dances well.", "say": "Elle danse bien.", "n": "Elle is she. Danse is the same after je, il and elle."}, {"s": "___ parle vite. (she)", "a": "Elle", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "She talks fast.", "say": "Elle parle vite.", "n": "Elle means she."}]}], "more": [{"id": "fr-0055", "lang": "fr", "kind": "word", "t": "J'", "r": "zh", "e": "I (before a vowel)", "say": "j'habite ici", "pic": "✂️", "note": "Je loses its e before a vowel or a silent h and joins the next word: j'habite, j'aime, j'ai. You already know J'ai faim.", "ex": {"t": "J'habite ici.", "r": "zha-BEET ee-SEE", "e": "I live here.", "w": ["J'habite", "ici."], "x": ["Je", "Tu", "Il"]}, "drills": [{"s": "___ habite ici. (I)", "a": "J'", "o": ["J'", "Je", "Tu", "Il", "Elle", "Nous"], "e": "I live here.", "say": "J'habite ici.", "n": "Before a vowel or a silent h, je becomes j'."}, {"s": "___ aime le café. (I)", "a": "J'", "o": ["J'", "Je", "Tu", "Il", "Elle", "Nous"], "e": "I like coffee.", "say": "J'aime le café.", "n": "Aime starts with a vowel, so je shrinks to j'."}]}, {"id": "fr-0056", "lang": "fr", "kind": "phrase", "t": "Il pleut.", "r": "eel PLUH", "e": "It's raining.", "say": "Il pleut.", "pic": "🌧️", "note": "Here il isn't 'he', it's just 'it'. French weather always uses il, like Il fait froid. Handy in the UK.", "ex": {"t": "Il pleut beaucoup ici.", "r": "eel pluh boh-KOO ee-SEE", "e": "It rains a lot here.", "w": ["Il", "pleut", "beaucoup", "ici."], "x": ["Elle", "Je", "pleuvent"]}, "drills": [{"s": "___ pleut beaucoup. (it)", "a": "Il", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "It's raining a lot.", "say": "Il pleut beaucoup.", "n": "Weather uses il, the 'it' of French."}, {"s": "___ pleut ce matin. (it)", "a": "Il", "o": ["Je", "Tu", "Il", "Elle", "Nous", "Vous"], "e": "It's raining this morning.", "say": "Il pleut ce matin.", "n": "Il is the 'it' in weather sentences."}]}, {"id": "fr-0057", "lang": "fr", "kind": "word", "t": "et", "r": "ay", "e": "and", "say": "et", "pic": "➕", "note": "The t is silent, so it sounds like the letter A. You have seen it in Et toi ?", "ex": {"t": "Il chante et elle danse.", "r": "eel SHANT ay el DONS", "e": "He sings and she dances.", "w": ["Il", "chante", "et", "elle", "danse."], "x": ["Je", "Tu", "ou"]}, "drills": [{"s": "Il chante ___ elle danse.", "a": "et", "o": ["et", "ou", "mais", "donc", "car"], "e": "He sings and she dances.", "say": "Il chante et elle danse.", "n": "Et is and. Ou is or, mais is but."}, {"s": "Je chante ___ tu danses. (and)", "a": "et", "o": ["et", "ou", "mais", "donc", "car"], "e": "I sing and you dance.", "say": "Je chante et tu danses.", "n": "Et joins two things, like and."}]}, {"id": "fr-0058", "lang": "fr", "kind": "word", "t": "Oui", "r": "wee", "e": "yes", "say": "oui", "pic": "👍", "note": "Non is no. Say oui as a short, flat 'wee', not a long English 'we'.", "ex": {"t": "Oui, il chante.", "r": "wee, eel SHANT", "e": "Yes, he sings.", "w": ["Oui,", "il", "chante."], "x": ["Non,", "elle", "chantes"]}, "drills": [{"s": "___, elle danse. (yes)", "a": "Oui", "o": ["Oui", "Non", "Si", "Bon", "Peut-être"], "e": "Yes, she dances.", "say": "Oui, elle danse.", "n": "Oui is yes, non is no."}, {"s": "___, il danse. (no)", "a": "Non", "o": ["Oui", "Non", "Si", "Bon", "Peut-être"], "e": "No, he dances.", "say": "Non, il danse.", "n": "Non is no, oui is yes."}]}], "rules": [{"id": "fr-R13", "lang": "fr", "title": "I, you, he, she: je, tu, il, elle", "body": "Every French sentence says who is doing it. The four little words for that are je (I), tu (you, one person you know well), il (he) and elle (she).\nIl and elle also mean 'it', because every French noun is masculine or feminine. And je shortens to j' before a vowel, as in j'ai and j'habite.", "ex": [{"t": "je", "r": "zhuh", "e": "I"}, {"t": "tu", "r": "tew", "e": "you (friend, family)"}, {"t": "il", "r": "eel", "e": "he, it"}, {"t": "elle", "r": "el", "e": "she, it"}]}], "wotd": {"e": "midnight", "fr": {"t": "minuit", "r": "mee-NWEE"}, "ru": {"t": "полночь", "r": "POL-noch"}, "zh": {"t": "午夜", "r": "wǔyè"}, "use": "It's New Year's Eve, so try: Il est minuit ! (eel eh mee-NWEE), Сейчас полночь (say-CHAS POL-noch) or 现在是午夜 (xiànzài shì wǔyè), which all mean it's midnight."}, "pool": [{"lang": "fr", "kind": "word", "t": "Nous", "r": "noo", "e": "We"}, {"lang": "fr", "kind": "word", "t": "Vous", "r": "voo", "e": "You (polite or more than one)"}, {"lang": "fr", "kind": "word", "t": "Ils", "r": "eel", "e": "They (masculine or mixed)"}, {"lang": "fr", "kind": "word", "t": "La porte", "r": "la PORT", "e": "The door"}, {"lang": "fr", "kind": "word", "t": "Le lait", "r": "luh LAY", "e": "The milk"}, {"lang": "ru", "kind": "word", "t": "Мост", "r": "most", "e": "Bridge"}, {"lang": "ru", "kind": "word", "t": "Король", "r": "ka-ROL", "e": "King"}, {"lang": "ru", "kind": "word", "t": "Центр", "r": "tsentr", "e": "Centre"}, {"lang": "zh", "kind": "word", "t": "再见", "r": "zàijiàn", "e": "Goodbye"}, {"lang": "zh", "kind": "word", "t": "多少钱", "r": "duōshǎo qián", "e": "How much is it?"}, {"lang": "zh", "kind": "word", "t": "入口", "r": "rùkǒu", "e": "Entrance"}], "news": [{"t": "У Google украли код передовых моделей искусственного интеллекта", "e": "Google has had the code of its most advanced artificial intelligence models stolen", "url": "https://www.bbc.com/russian/articles/cwj00z4eml24o", "g": {"у": "from, at (У Google = from Google)", "украли": "stole", "код": "code", "передовых": "advanced, cutting-edge", "моделей": "models (of models)", "искусственного": "artificial (of artificial)", "интеллекта": "intelligence (of intelligence)"}}, {"t": "В Турции автобус, следовавший в Грузию, упал с обрыва: более 20 погибших", "e": "In Turkey a bus travelling to Georgia fell off a cliff: more than 20 dead", "url": "https://www.bbc.com/russian/articles/cq999pmmxje0o", "g": {"в": "in, to (into)", "турции": "Turkey (in Turkey)", "автобус": "bus", "следовавший": "travelling, that was heading", "грузию": "Georgia (to Georgia)", "упал": "fell", "с": "off, from", "обрыва": "cliff (of a cliff)", "более": "more than", "погибших": "dead (of those who died)"}}, {"t": "Новый этап крупнейшего обмена военнопленными: в Украину и Россию вернулись по 350 человек", "e": "New stage of the largest prisoner of war exchange: 350 people each have returned to Ukraine and Russia", "url": "https://www.bbc.com/russian/articles/cqrkknk47r84o", "g": {"новый": "new", "этап": "stage", "крупнейшего": "largest (of the largest)", "обмена": "exchange (of the exchange)", "военнопленными": "prisoners of war", "в": "into, to", "украину": "Ukraine (to Ukraine)", "и": "and", "россию": "Russia (to Russia)", "вернулись": "returned", "по": "each, apiece", "человек": "people"}}]}</script>
+</div>
+
+<script src="demo-backend.js"></script>
+<script src="app.js"></script>
+<script src="pushups.js"></script>
+<script src="calendar.js"></script>
+<script src="train-data.js"></script>
+<script src="train.js"></script>
+<script src="climb.js"></script>
+
+
+</body>
+</html>
+
+</body></html>

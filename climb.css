@@ -1,0 +1,49 @@
+/* Climbing Log page. Builds on train.css classes. */
+#climbview { display: none; }
+body.cl-on main.page { display: none; }
+body.cl-on #climbview { display: block; padding-bottom: 80px; }
+#climbview .trtabs.cl-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#climbview.tr-run .trtop, #climbview.tr-run #cl-stats, #climbview.tr-run .trtabs { display: none; }
+#climbview.tr-run .trmain { padding-top: 6px; }
+#climbview.tr-run .tr-runhead { top: 0; }
+.cl-card { border: 2px solid var(--ink); background: var(--white); padding: 12px; display: grid; gap: 10px; }
+.cl-card .tr-btn.go[disabled] { opacity: .5; }
+.cl-lab { margin: 0; font: 700 12px var(--body); letter-spacing: 1.2px; text-transform: uppercase; color: var(--grey); }
+.cl-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.cl-gb { min-height: 48px; border: 2px solid var(--ink); background: var(--white); color: var(--ink); font: 400 24px var(--display); cursor: pointer; }
+.cl-gb.on { background: var(--ink); color: #ffcc33; box-shadow: 3px 3px 0 #ffcc33; }
+.cl-g { display: inline-grid; place-items: center; min-width: 44px; height: 44px; border: 4px solid var(--ink); font: 400 22px var(--display); background: var(--white); flex: none; }
+.cl-g.big { min-width: 64px; height: 64px; font-size: 34px; }
+.cl-curhead { display: flex; align-items: center; gap: 12px; } .cl-curhead > div { display: grid; gap: 2px; } .cl-curhead span { font-size: 13px; color: var(--grey); }
+.cl-big2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cl-big2 button { min-height: 96px; font: 400 40px var(--display); letter-spacing: .5px; text-transform: uppercase; border: 3px solid var(--ink); cursor: pointer; }
+.cl-fell { background: #fff; color: #e5384f; } .cl-sent { background: #19c36b; color: #fff; }
+.cl-list { display: grid; gap: 0; } .cl-list h3 { margin: 6px 0; }
+.cl-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.cl-row > div { flex: 1; min-width: 0; display: grid; gap: 1px; } .cl-row span { font-size: 12px; color: var(--grey); }
+.cl-row.flash .cl-g { background: #19c36b; color: #fff; } .cl-row.send .cl-g { background: #e8f8ef; } .cl-row.proj .cl-g { background: #fbe9ec; }
+.cl-bars { display: grid; gap: 6px; } .cl-bar { display: grid; grid-template-columns: 56px 1fr auto; gap: 8px; align-items: center; font-size: 13px; }
+.cl-bar i { display: block; height: 16px; background: #e3e3dc; } .cl-bar u { display: block; height: 100%; } .cl-bar em { font-style: normal; font-size: 12px; color: var(--grey); }
+.cl-tab { width: 100%; border-collapse: collapse; font-size: 14px; } .cl-tab th, .cl-tab td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--rule); } .cl-tab th { font: 700 11px var(--body); letter-spacing: 1px; text-transform: uppercase; color: var(--grey); }
+.tr-form input, .tr-form select { min-height: 44px; font-size: 16px; }
+/* room map */
+.cl-pick { display: grid; gap: 8px; }
+.cl-map { display: grid; gap: 6px; }
+.cl-mapbar { display: flex; align-items: center; gap: 14px; font: 700 12px var(--body); letter-spacing: 1px; text-transform: uppercase; color: var(--grey); } .cl-mapbar span { flex: 1; }
+.cl-mapbar .tr-link[disabled] { opacity: .35; }
+.cl-mapscroll { overflow: auto; max-height: 70vh; border: 2px solid var(--ink); background: #fbfaf5; -webkit-overflow-scrolling: touch; }
+.cl-svg { display: block; max-width: none; }
+.cl-w { cursor: pointer; outline: none; }
+.cl-w text { font-family: var(--display); fill: #111; stroke: #fff; stroke-width: 4px; paint-order: stroke; pointer-events: none; }
+.cl-w:hover rect:nth-of-type(2) { stroke-width: 5px; }
+.cl-w:focus-visible rect:nth-of-type(2) { stroke: #2f7fe0; stroke-width: 6px; }
+.cl-wallinfo { display: grid; gap: 2px; min-height: 40px; align-content: start; } .cl-wallinfo span { font-size: 13px; color: var(--grey); }
+.cl-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--grey); } .cl-legend span { display: inline-flex; align-items: center; gap: 5px; } .cl-legend i { width: 12px; height: 12px; border: 1.5px solid #111; display: inline-block; }
+.cl-gradrow { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--grey); } .cl-grad { flex: 1; height: 10px; border: 1.5px solid var(--ink); background: linear-gradient(90deg, #f0eee4, #16a05a); }
+.cl-note { width: 100%; box-sizing: border-box; min-height: 64px; padding: 10px; font: 16px var(--body); color: var(--ink); border: 2px solid var(--ink); background: var(--white); resize: vertical; }
+.cl-pick select { min-height: 44px; font-size: 16px; }
+.cl-hist { display: grid; gap: 6px; }
+.cl-prob { display: flex; align-items: center; gap: 10px; text-align: left; width: 100%; padding: 8px; border: 2px solid var(--ink); background: var(--white); color: var(--ink); cursor: pointer; font: inherit; }
+.cl-prob > div { display: grid; gap: 1px; min-width: 0; } .cl-prob span { font-size: 12px; color: var(--grey); }
+.cl-prob.sent { background: #e8f8ef; } .cl-prob.proj { background: #fbe9ec; } .cl-prob.on { box-shadow: 3px 3px 0 var(--ink); }
+.cl-before { margin: 0; padding: 8px 10px; font-size: 13px; border-left: 4px solid var(--grey); background: #f3f2ec; } .cl-before.sent { border-color: #19c36b; background: #e8f8ef; } .cl-before.proj { border-color: #e5384f; background: #fbe9ec; }
